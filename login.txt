@@ -1,13 +1,2 @@
-this is login page 
+dev1
 
-add field1
-
-add field2
-
-give 1 submit button
-
-i am developer 1111111111
-
-
-11111111111
-qwerty111
